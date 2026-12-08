@@ -11,6 +11,8 @@
 
 ### ✈️ 비행 기록 · Flight log
 
+**[작은 웹 작품 모음](https://github.com/hzuani/made-by-hzuani)** · [2026 1학년부 해단식 초대장 열기](https://hzuani.github.io/made-by-hzuani/haedansik-2026/)
+
 | 기체 (프로젝트) | 임무 | 상태 |
 |---|---|---|
 | **[자리 배치 프로그램](https://github.com/hzuani/random-seatchange)** · [써보기](https://hzuani.github.io/random-seatchange/) | 나이스 엑셀 연동, 무작위 섞기, 좌석 고정·교환, 인쇄 | ![비행 중](https://img.shields.io/badge/비행_중-1D9E75?style=flat-square) |
